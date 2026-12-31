@@ -175,7 +175,7 @@ def client_handle(client, addr, username, password):
         client.close()
 
 
-# SSH-Bases Honeypots
+# SSH-Based Honeypots
 
 def honeypot(address, port , username ,password):
 
@@ -196,4 +196,3 @@ def honeypot(address, port , username ,password):
         except Exception as error :
             print(error)
 
-honeypot("127.0.0.1", 2223 ,"username" , 'password')
