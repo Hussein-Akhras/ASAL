@@ -195,4 +195,3 @@ def honeypot(address, port , username ,password):
 
         except Exception as error :
             print(error)
-

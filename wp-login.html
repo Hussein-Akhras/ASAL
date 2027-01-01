@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In &lsaquo; My Site &mdash; WordPress</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #f0f0f1;
+            font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 13px;
+            line-height: 1.4;
+            color: #3c434a;
+        }
+        #login {
+            width: 320px;
+            margin: 8% auto 0;
+            padding: 8px 0 26px;
+        }
+        .login-logo {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 20px;
+            font-weight: 600;
+            color: #3c434a;
+        }
+        /* Placeholder — put your fake site name or logo here */
+        #loginform {
+            background: #fff;
+            padding: 26px 24px;
+            border: 1px solid #c3c4c7;
+            box-shadow: 0 1px 3px rgba(0,0,0,.04);
+        }
+        label {
+            display: block;
+            margin-bottom: 3px;
+            font-size: 14px;
+        }
+        .input {
+            width: 100%;
+            padding: 8px;
+            margin: 2px 0 16px;
+            border: 1px solid #8c8f94;
+            border-radius: 3px;
+            font-size: 16px;
+        }
+        .input:focus {
+            border-color: #2271b1;
+            box-shadow: 0 0 0 1px #2271b1;
+            outline: 2px solid transparent;
+        }
+        .button-primary {
+            width: 100%;
+            background: #2271b1;
+            color: #fff;
+            border: 1px solid #2271b1;
+            border-radius: 3px;
+            padding: 8px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .button-primary:hover { background: #135e96; }
+        .forgetmenot { margin-bottom: 16px; font-weight: 400; }
+        .forgetmenot label { display: inline; font-size: 13px; }
+        #nav, #backtoblog {
+            text-align: center;
+            margin-top: 16px;
+            font-size: 13px;
+        }
+        #nav a, #backtoblog a { color: #50575e; text-decoration: none; }
+        #nav a:hover, #backtoblog a:hover { color: #2271b1; }
+    </style>
+</head>
+<body>
+    <div id="login">
+        <h1 class="login-logo">My Site</h1>
+
+        <form name="loginform" id="loginform" action="/wp-login.php" method="post">
+            <label for="user_login">Username or Email Address</label>
+            <input type="text" name="log" id="user_login" class="input" autocapitalize="off" autocomplete="username">
+
+            <label for="user_pass">Password</label>
+            <input type="password" name="pwd" id="user_pass" class="input" autocomplete="current-password">
+
+            <div class="forgetmenot">
+                <input name="rememberme" type="checkbox" id="rememberme" value="forever">
+                <label for="rememberme">Remember Me</label>
+            </div>
+
+            <input type="submit" name="wp-submit" id="wp-submit" class="button-primary" value="Log In">
+        </form>
+
+        <p id="nav">
+            <a href="#">Lost your password?</a>
+        </p>
+        <p id="backtoblog">
+            <a href="#">&larr; Go to My Site</a>
+        </p>
+    </div>
+</body>
+</html>
